@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Palette based on Logo: Violet, Sky Blue, White -->
+    <color name="colorPrimary">#7B1FA2</color> <!-- Deep Violet -->
+    <color name="colorPrimaryDark">#4A148C</color>
+    <color name="colorAccent">#03A9F4</color> <!-- Sky Blue -->
+
+    <color name="violet_light">#F3E5F5</color>
+    <color name="sky_blue_light">#E1F5FE</color>
+    <color name="bleu_ciel_light">#E1F5FE</color>
+
+    <color name="background">#F5F7FA</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <!-- Status Colors -->
+    <color name="status_admis">#4CAF50</color> <!-- Success Green -->
+    <color name="status_redoublant">#F44336</color> <!-- Error Red -->
+
+    <color name="divider">#DFE6E9</color>
+</resources>
